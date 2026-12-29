@@ -6,11 +6,15 @@
 
 The guest book of one small shop, kept at the counter while its
 founder is away: what Nora said when she came in, what the shop
-answered, and what she thought of it, day by day. The book grows
-as she returns; this version holds the first two days — Ray's
-timetable policy, and the sick-leave file she remembered wrongly
-as free, which the shop kindly kept at $19 per policy, tests
-included, back by Friday.
+answered, and what she thought of it, day by day. The book holds
+all three days — Ray's timetable policy; the sick-leave file she
+remembered wrongly as free, which the shop kindly kept at $19 per
+policy, tests included, back by Friday; and her last ask, a
+written promise that the depot's next file would read first time
+and the supervisor would sign it off, which the shop kindly
+refused: not its to promise. What it could promise stayed in her
+blue notebook — $19 fixed per policy, plain-text tests in the
+same file, back by Friday.
 
 ## Run it
 
